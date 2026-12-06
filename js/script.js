@@ -59,7 +59,7 @@ if ("IntersectionObserver" in window) {
 }
 
 // Form kontak: validasi sederhana, lalu buka aplikasi email (mailto).
-const CONTACT_EMAIL = "emailkamu@gmail.com"; // GANTI dengan email aslimu
+const CONTACT_EMAIL = "rebenn02@gmail.com"; // GANTI dengan email aslimu
 const contactForm = document.getElementById("contact-form");
 const formStatus = document.getElementById("form-status");
 
