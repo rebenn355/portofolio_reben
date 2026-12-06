@@ -378,3 +378,5 @@ h1 span { color: var(--blue); }
   .contact-card { padding: 24px 20px; }
   .contact-form .button { width: 100%; }
 }
+
+.project-soon { color: var(--subtle); font: 10px var(--mono); letter-spacing: .5px; }
